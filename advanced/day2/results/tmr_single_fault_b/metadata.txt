@@ -1,0 +1,13 @@
+ASTRA-FT ADVANCED DAY 2 FORMAL PROOF
+Proof: tmr_single_fault_b
+Top: formal_tmr_single_fault_b
+Solver: z3
+Timeout: 60s
+Date: 2026-11-30T10:10:56+00:00
+Git commit: a9ab1bbf3c1ffbd4c9a5046c7753a6addec40413
+
+Source files:
+rtl/tmr/majority_voter.sv
+rtl/tmr/replica_core.sv
+rtl/tmr/astra_tmr_subsystem.sv
+formal/advanced/day2/tmr/formal_tmr_single_fault_b.sv

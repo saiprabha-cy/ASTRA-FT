@@ -3324,6 +3324,6 @@ Dumping module `\astra_ft_system'.
 Dumping module `\secded_decoder_32'.
 Dumping module `\secded_encoder_32'.
 
-End of script. Logfile hash: e6c02b9c77, CPU: user 4.70s system 0.10s, MEM: 49.83 MB peak
+End of script. Logfile hash: e6c02b9c77, CPU: user 4.09s system 0.06s, MEM: 49.73 MB peak
 Yosys 0.33 (git sha1 2584903a060)
-Time spent: 26% 43x opt_expr (1 sec), 12% 1x abc (0 sec), ...
+Time spent: 21% 43x opt_expr (0 sec), 13% 1x abc (0 sec), ...

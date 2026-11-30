@@ -785,6 +785,6 @@ Found and reported 0 problems.
 7.2. Executing DEMUXMAP pass.
 Dumping module `\watchdog_recovery_fsm'.
 
-End of script. Logfile hash: 4e20fc4467, CPU: user 0.87s system 0.06s, MEM: 20.91 MB peak
+End of script. Logfile hash: 4e20fc4467, CPU: user 0.84s system 0.02s, MEM: 20.97 MB peak
 Yosys 0.33 (git sha1 2584903a060)
-Time spent: 21% 29x opt_expr (0 sec), 18% 1x techmap (0 sec), ...
+Time spent: 24% 29x opt_expr (0 sec), 18% 1x techmap (0 sec), ...

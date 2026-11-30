@@ -1,0 +1,9 @@
+ M reports/synthesis/astra_ft_system_synthesis.txt
+ M reports/synthesis/astra_tmr_subsystem_synthesis.txt
+ M reports/synthesis/ecc_memory_32_synthesis.txt
+ M reports/synthesis/ecc_scrubber_32_synthesis.txt
+ M reports/synthesis/replica_core_synthesis.txt
+ M reports/synthesis/watchdog_recovery_fsm_synthesis.txt
+ M sim_astra_integration
+ M sim_watchdog
+?? advanced/

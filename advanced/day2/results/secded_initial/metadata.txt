@@ -1,0 +1,12 @@
+ASTRA-FT ADVANCED DAY 2 FORMAL PROOF
+Proof: secded_initial
+Top: formal_secded
+Solver: z3
+Date: 2026-11-28T19:20:07+00:00
+Git commit: a9ab1bbf3c1ffbd4c9a5046c7753a6addec40413
+
+Source files:
+rtl/ecc/secded_encoder_32.sv
+rtl/ecc/secded_decoder_32.sv
+formal/advanced/day2/secded/formal_secded.sv
+

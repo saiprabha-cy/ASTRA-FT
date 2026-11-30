@@ -1,0 +1,35 @@
+ASTRA-FT DAY 2 FORMAL TOOL AUDIT
+Date: 2026-11-28T19:16:25+00:00
+
+===== yosys =====
+/usr/bin/yosys
+Yosys 0.33 (git sha1 2584903a060)
+
+===== yosys-smtbmc =====
+/usr/bin/yosys-smtbmc
+yosys-smtbmc [options] <yosys_smt2_output>
+
+    -h, --help
+    	show this message
+
+    -t <num_steps>
+    -t <skip_steps>:<num_steps>
+    -t <skip_steps>:<step_size>:<num_steps>
+
+===== z3 =====
+/usr/bin/z3
+Z3 version 4.8.12 - 64 bit
+
+===== boolector =====
+/usr/bin/boolector
+1.5.118
+
+===== bitwuzla =====
+NOT INSTALLED
+
+===== cvc5 =====
+NOT INSTALLED
+
+===== sby =====
+NOT INSTALLED
+

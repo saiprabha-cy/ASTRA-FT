@@ -1,0 +1,25 @@
+DATE:
+2026-11-28T18:33:59+00:00
+
+GIT:
+a9ab1bbf3c1ffbd4c9a5046c7753a6addec40413
+
+OPENROAD:
+openroad: command not found
+
+YOSYS:
+Yosys 0.33 (git sha1 2584903a060)
+
+OPENLANE:
+openlane: command not found
+
+KLAYOUT:
+KLayout 0.28.16
+
+MAGIC:
+Command 'magic' not found, but can be installed with:
+sudo apt install magic
+
+NETGEN:
+Command 'netgen' not found, but can be installed with:
+sudo apt install netgen

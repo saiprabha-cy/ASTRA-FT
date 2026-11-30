@@ -1,0 +1,11 @@
+ASTRA-FT ADVANCED DAY 2 FORMAL PROOF
+Proof: voter_advanced
+Top: formal_voter_advanced
+Solver: z3
+Date: 2026-11-28T19:04:49+00:00
+Git commit: a9ab1bbf3c1ffbd4c9a5046c7753a6addec40413
+
+Source files:
+rtl/tmr/majority_voter.sv
+formal/advanced/day2/voter/formal_voter_advanced.sv
+

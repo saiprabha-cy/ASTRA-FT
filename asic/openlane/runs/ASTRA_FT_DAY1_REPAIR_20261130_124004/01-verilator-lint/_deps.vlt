@@ -1,0 +1,5 @@
+`verilator_config
+lint_off -rule DECLFILENAME
+lint_off -rule EOFNEWLINE
+lint_off -rule UNDRIVEN -file "/home/saipr/projects/ASTRA-FT/asic/openlane/runs/ASTRA_FT_DAY1_REPAIR_20261130_124004/tmp/512e9ea6104a4da4938fe611459a7d20.bb.v"
+lint_off -rule UNUSEDSIGNAL -file "/home/saipr/projects/ASTRA-FT/asic/openlane/runs/ASTRA_FT_DAY1_REPAIR_20261130_124004/tmp/512e9ea6104a4da4938fe611459a7d20.bb.v"

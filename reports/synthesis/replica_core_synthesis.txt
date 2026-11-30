@@ -548,6 +548,6 @@ Found and reported 0 problems.
 7.2. Executing DEMUXMAP pass.
 Dumping module `\replica_core'.
 
-End of script. Logfile hash: b1e0791fd6, CPU: user 0.50s system 0.04s, MEM: 21.27 MB peak
+End of script. Logfile hash: b1e0791fd6, CPU: user 0.48s system 0.04s, MEM: 21.28 MB peak
 Yosys 0.33 (git sha1 2584903a060)
-Time spent: 23% 1x abc (0 sec), 20% 21x opt_expr (0 sec), ...
+Time spent: 24% 1x abc (0 sec), 19% 21x opt_expr (0 sec), ...

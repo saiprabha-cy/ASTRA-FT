@@ -1750,6 +1750,6 @@ Dumping module `\ecc_memory_32'.
 Dumping module `\secded_decoder_32'.
 Dumping module `\secded_encoder_32'.
 
-End of script. Logfile hash: c884d2049c, CPU: user 2.06s system 0.06s, MEM: 33.62 MB peak
+End of script. Logfile hash: c884d2049c, CPU: user 1.96s system 0.04s, MEM: 33.55 MB peak
 Yosys 0.33 (git sha1 2584903a060)
-Time spent: 22% 29x opt_expr (0 sec), 13% 1x abc (0 sec), ...
+Time spent: 24% 29x opt_expr (0 sec), 14% 1x abc (0 sec), ...

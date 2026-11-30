@@ -878,6 +878,6 @@ Dumping module `$paramod\majority_voter\WIDTH=s32'000000000000000000000000001000
 Dumping module `$paramod\replica_core\WIDTH=s32'00000000000000000000000000100000'.
 Dumping module `\astra_tmr_subsystem'.
 
-End of script. Logfile hash: 5198d3ae2b, CPU: user 0.67s system 0.03s, MEM: 22.09 MB peak
+End of script. Logfile hash: 5198d3ae2b, CPU: user 0.65s system 0.01s, MEM: 22.00 MB peak
 Yosys 0.33 (git sha1 2584903a060)
 Time spent: 23% 1x abc (0 sec), 19% 21x opt_expr (0 sec), ...
