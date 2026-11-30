@@ -1,6 +1,6 @@
 # ASTRA-FT
 
-### Fault-Tolerant Digital System for Aerospace Applications
+### Aerospace Systems: Tolerant and Resilient Architecture — Fault-Tolerant Digital System
 
 <p align="center">
   <strong>SystemVerilog RTL · Triple Modular Redundancy · SECDED ECC · Fault Injection · FPGA Mapping · ASIC RTL-to-GDS</strong>
