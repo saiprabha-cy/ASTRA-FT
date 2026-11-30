@@ -3,10 +3,6 @@
 ### Fault-Tolerant Digital System for Aerospace Applications
 
 <p align="center">
-  <img src="reports/advanced/day1/openroad_gui/01_full_routed_layout.png" alt="ASTRA-FT final routed ASIC layout inspected in OpenROAD" width="92%">
-</p>
-
-<p align="center">
   <strong>SystemVerilog RTL · Triple Modular Redundancy · SECDED ECC · Fault Injection · FPGA Mapping · ASIC RTL-to-GDS</strong>
 </p>
 
@@ -25,7 +21,6 @@
 </p>
 
 ---
-
 ## Overview
 
 **ASTRA-FT** is a SystemVerilog-based fault-tolerant digital-system design exploring how compute redundancy, error detection and correction, memory integrity, fault monitoring, and recovery control can be integrated into an architecture inspired by aerospace computing requirements.
@@ -378,11 +373,11 @@ The final routed database was loaded in the OpenROAD GUI with the SKY130 technol
 
 #### Clock-tree view
 
-![ASTRA-FT clock tree in OpenROAD](reports/advanced/day1/openroad_gui/03_clock_tree.jpg)
+![ASTRA-FT clock tree in OpenROAD](reports/advanced/day1/openroad_gui/03_clock_tree.png)
 
 #### Critical-path view
 
-![ASTRA-FT critical path in OpenROAD](reports/advanced/day1/openroad_gui/04_critical_path.jpg)
+![ASTRA-FT critical path in OpenROAD](reports/advanced/day1/openroad_gui/04_critical_path.png)
 
 The OpenROAD images document GUI inspection of the final routed database. Timing values and pass/fail conclusions are taken from generated reports, not inferred from screenshot appearance.
 
